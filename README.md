@@ -12,3 +12,7 @@ python3 -m http.server    # preview at http://localhost:8000
 `index.html` is committed, so Vercel serves the folder as it is, with no build step.
 
 The clips in `assets/broll/` were rendered with `phantom broll clip`, and the thumbnails in `assets/thumbs/` are from the videos the page links to.
+
+## Author
+
+Built by [Hassan Aziz](https://hassandev.me).
