@@ -1,5 +1,5 @@
 // Generates index.html from the content below. Run: node build.mjs
-// The page is static; Vercel serves the committed index.html as is.
+// The page is static; Cloudflare serves the committed index.html as is.
 import { writeFileSync } from 'node:fs';
 
 const GITHUB = 'https://github.com/hassanaziz0012/phantom-editor';
@@ -260,6 +260,7 @@ const html = `<!doctype html>
 <meta property="og:title" content="Phantom Editor">
 <meta property="og:description" content="A video editor that isn't there. ${total} commands that take a YouTube video from raw recording to uploaded.">
 <meta property="og:type" content="website">
+<link rel="canonical" href="https://phantom.hassandev.me/">
 <meta property="og:url" content="https://phantom.hassandev.me">
 <meta property="og:image" content="https://phantom.hassandev.me/assets/og.jpg">
 <meta name="twitter:card" content="summary_large_image">

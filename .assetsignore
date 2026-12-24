@@ -1,0 +1,5 @@
+.*
+*.md
+build.mjs
+wrangler.jsonc
+node_modules
