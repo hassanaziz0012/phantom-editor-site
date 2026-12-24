@@ -9,7 +9,11 @@ node build.mjs            # regenerate index.html after editing content
 python3 -m http.server    # preview at http://localhost:8000
 ```
 
-`index.html` is committed, so Vercel serves the folder as it is, with no build step.
+`index.html` is committed, so there's no build step on deploy. The site is a Cloudflare Worker with static assets; pushing doesn't deploy it:
+
+```bash
+npx wrangler deploy
+```
 
 The clips in `assets/broll/` were rendered with `phantom broll clip`, and the thumbnails in `assets/thumbs/` are from the videos the page links to.
 
